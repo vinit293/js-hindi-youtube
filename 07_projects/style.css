@@ -1,0 +1,84 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+/* Navigation */
+nav {
+    background-color: #e5e5e5;
+    padding: 10px;
+    border-bottom: 1px solid #999;
+}
+
+nav a {
+    display: inline-block;
+    width: 110px;
+    padding: 8px;
+    margin: 0 3px;
+    text-decoration: none;
+    color: black;
+    background-color: #ddd;
+    border: 1px solid black;
+    border-radius: 3px;
+}
+
+/* Main Container */
+.canvas {
+    margin: 80px auto;
+    width: 80%;
+    text-align: center;
+}
+
+h1 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+/* Color Buttons */
+.button {
+    display: inline-block;
+    width: 80px;
+    height: 80px;
+    border: 2px solid black;
+    cursor: pointer;
+    margin: 0 2px;
+}
+
+#grey {
+    background-color: grey;
+}
+
+#white {
+    background-color: white;
+}
+
+#blue {
+    background-color: blue;
+}
+
+#yellow {
+    background-color: yellow;
+}
+
+#purple {
+    background-color: purple;
+}
+
+/* Instructions */
+h2 {
+    font-size: 20px;
+    margin-top: 18px;
+    line-height: 1.2;
+}
+
+h2 span {
+    display: block;
+}
